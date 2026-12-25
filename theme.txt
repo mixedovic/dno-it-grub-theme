@@ -1,0 +1,125 @@
+# ============================================================================
+#  DNO-IT // BOOT HUB  -  Ventoy / GRUB2 gfxmenu theme
+#  Design canvas: 1920 x 1080 (use gfxmode 1920x1080 in ventoy.json)
+#  Art is baked into background.png; all interactive labels below are live.
+# ============================================================================
+
+desktop-image: "background.png"
+desktop-image-scale-method: "crop"
+desktop-image-h-align: "center"
+desktop-image-v-align: "center"
+desktop-color: "#030912"
+title-text: ""
+title-color: "#f2fbff"
+message-font: "DNO Mono Regular 20"
+message-color: "#f2fbff"
+message-bg-color: "#071321"
+
+# Framed, full-width editor / CLI terminal (press E or C).
+terminal-box: "terminal_box_*.png"
+terminal-font: "DNO Mono Regular 20"
+terminal-border: "12"
+terminal-left: "104"
+terminal-top: "96"
+terminal-width: "1712"
+terminal-height: "888"
+
+# ----------------------------------------------------------------------------
+# Boot menu: seven rows, styled selection, optional slim scrollbar
+# ----------------------------------------------------------------------------
++ boot_menu {
+  left = 148
+  top = 438
+  width = 770
+  height = 486
+  item_font = "DNO UI SemiBold 30"
+  selected_item_font = "DNO UI Bold 30"
+  item_color = "#b4d3e3"
+  selected_item_color = "#f8fdff"
+  item_height = 62
+  item_spacing = 8
+  item_padding = 0
+  item_icon_space = 0
+  icon_width = 60
+  icon_height = 32
+  item_pixmap_style = "item_*.png"
+  selected_item_pixmap_style = "select_*.png"
+
+  scrollbar = true
+  scrollbar_width = 8
+  scrollbar_frame = "scrollbar_track_*.png"
+  scrollbar_thumb = "scrollbar_thumb_*.png"
+  scrollbar_slice = "center"
+  scrollbar_left_pad = 8
+  scrollbar_right_pad = 12
+  scrollbar_top_pad = 6
+  scrollbar_bottom_pad = 6
+}
+
+# ----------------------------------------------------------------------------
+# Ventoy hotkey hint: lives in the bottom dock
+# ----------------------------------------------------------------------------
++ hbox {
+  left = 402
+  top = 985
+  width = 1040
+  height = 28
+  + label { text = "@VTOY_HOTKEY_TIP@" color = "#b4d3e2" font = "DNO Mono Regular 16" align = "left" }
+}
+
+# ----------------------------------------------------------------------------
+# Ventoy timeout indicator: filled bar + live seconds in the dock
+# ----------------------------------------------------------------------------
++ progress_bar {
+  id = "__timeout__"
+  text = "@TIMEOUT_NOTIFICATION_SHORT@"
+  left = 1464
+  top = 980
+  width = 132
+  height = 28
+  font = "DNO Mono Medium 16"
+  text_color = "#041520"
+  border_color = "#2d91ae"
+  bg_color = "#2b7088"
+  fg_color = "#70e3ff"
+}
+
+# ----------------------------------------------------------------------------
+# Dynamic Ventoy mode flags. They show only while a mode is active and sit
+# in the free space to the right of the panel heading.
+# ----------------------------------------------------------------------------
++ hbox {
+  left = 636
+  top = 334
+  width = 280
+  height = 24
+  + label { text = "@VTOY_MEM_DISK@" color = "#ffb45c" font = "DNO Mono Medium 16" align = "right" width = 280 }
+}
++ hbox {
+  left = 636
+  top = 354
+  width = 280
+  height = 24
+  + label { text = "@VTOY_ISO_RAW@" color = "#ffc373" font = "DNO Mono Medium 16" align = "right" width = 280 }
+}
++ hbox {
+  left = 636
+  top = 374
+  width = 280
+  height = 24
+  + label { text = "@VTOY_GRUB2_MODE@" color = "#72e8ff" font = "DNO Mono Medium 16" align = "right" width = 280 }
+}
++ hbox {
+  left = 636
+  top = 394
+  width = 280
+  height = 24
+  + label { text = "@VTOY_WIMBOOT_MODE@" color = "#72e8ff" font = "DNO Mono Medium 16" align = "right" width = 280 }
+}
++ hbox {
+  left = 636
+  top = 414
+  width = 280
+  height = 24
+  + label { text = "@VTOY_ISO_UEFI_DRV@" color = "#a7dcee" font = "DNO Mono Medium 16" align = "right" width = 280 }
+}

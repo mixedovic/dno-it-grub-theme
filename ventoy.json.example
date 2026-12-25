@@ -1,0 +1,17 @@
+{
+  "theme": {
+    "file": "/ventoy/themes/dno-it/theme.txt",
+    "gfxmode": "1920x1080",
+    "display_mode": "GUI",
+    "ventoy_left": "80%",
+    "ventoy_top": "96.2%",
+    "ventoy_color": "#4b8ca5",
+    "fonts": [
+      "/ventoy/themes/dno-it/fonts/dno-ui-semibold-30.pf2",
+      "/ventoy/themes/dno-it/fonts/dno-ui-bold-30.pf2",
+      "/ventoy/themes/dno-it/fonts/dno-mono-regular-16.pf2",
+      "/ventoy/themes/dno-it/fonts/dno-mono-medium-16.pf2",
+      "/ventoy/themes/dno-it/fonts/dno-mono-regular-20.pf2"
+    ]
+  }
+}
