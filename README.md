@@ -195,7 +195,7 @@ VENTOY:\
 
 ## Благодарности
 
-Спасибо сообществу **DNO-IT** за атмосферу, календарь и фирменный логотип. Отдельное спасибо авторам открытых шрифтов [Manrope](https://github.com/googlefonts/manrope), [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) и [Unbounded](https://github.com/googlefonts/unbounded).
+Спасибо сообществу **DNO-IT** за атмосферу, фон и фирменный логотип. Отдельное спасибо авторам открытых шрифтов [Manrope](https://github.com/googlefonts/manrope), [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) и [Unbounded](https://github.com/googlefonts/unbounded).
 
 С Новым годом! Пусть загрузка будет быстрой, а праздничное настроение — круглый год.
 
